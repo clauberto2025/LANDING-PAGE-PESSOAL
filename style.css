@@ -1,0 +1,85 @@
+/* Reset básico para melhor consistência entre navegadores */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f4f4f9; /* Fundo claro */
+    color: #333; /* Cor do texto principal */
+    line-height: 1.6;
+}
+
+header {
+    background-color: #007bff; /* Cor primária, azul */
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+main {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+section {
+    background-color: white;
+    padding: 30px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Estilo para o formulário */
+#formulario label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+#formulario input[type="text"], 
+#formulario input[type="email"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+#formulario button {
+    background-color: #28a745; /* Cor de sucesso, verde */
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1.1em;
+    transition: background-color 0.3s;
+}
+
+#formulario button:hover {
+    background-color: #218838;
+}
+
+.destaque {
+    background-color: #ffc107; /* Cor de aviso, amarelo */
+    padding: 15px;
+    border-left: 5px solid #ff9800;
+    margin-top: 15px;
+    border-radius: 4px;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #333;
+    color: white;
+    margin-top: 20px;
+}
